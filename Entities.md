@@ -1,0 +1,77 @@
+## Bands
+**table name: bands**
+
+| id | name | url |
+| -------- | -------- | -------- |
+| int     | text     | text nullable |
+
+## Dance teachers
+**table name: dance_teachers**
+
+| id | name | url |
+| -------- | -------- | -------- |
+| int     | text     | text nullable |
+
+## DJs
+**table name: djs**
+
+| id | name | url |
+| -------- | -------- | -------- |
+| int     | text     | text nullable |
+
+## Dances
+**table name: dances**
+
+| id | name | content |
+| -------- | -------- | -------- |
+| int     | text     | text nullable |
+
+
+
+## Articles
+**table name: articles**
+
+| id | title | photo | content |
+| -------- | -------- | -------- | -------- |
+| int     | text     |  text |  text nullable |
+
+
+
+
+## Workshops
+**table name: workshops**
+
+| id | title | photo | start_date | end_date | program | content | dance_id | techer_id | level | facebook_event | application_form |
+| -------- | -------- | -------- | -------- | -------- | -------- | -------- | -------- | -------- | -------- | -------- | -------- |
+| int     | text     | text |  datetime |  datetime | text | text | int | int | text | text | text |
+
+
+## Parties
+**table name: parties**
+
+| id | title | photo | start_date | end_date | program | content | dance_id | level | facebook_event | application_form | spot | bss |
+| -------- | -------- | -------- | -------- | -------- | -------- | -------- | -------- | -------- | -------- | -------- | -------- | -------- |
+| int     | text     | text |  datetime |  datetime | text | text | int | text | text | text | text | text |
+
+
+## Party teacher
+**table name: party_teacher**
+
+| id | party_id | teacher_id | dance_id | level | length |
+| -------- | -------- | -------- | -------- | -------- | -------- | 
+| int     | int     | int |  int | text | text |
+
+## Users
+**table name: users**
+
+| id | name | email | role | authsch_id | member_id |
+| -------- | -------- | -------- | -------- | -------- | -------- | 
+| int     | text     | text |  text | int | int |
+
+## Members
+**table name: members**
+
+| id | name | email | position | description |
+| --- | --- | --- | --- | --- | 
+| int | text | text | text | int |
+
