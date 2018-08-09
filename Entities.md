@@ -41,7 +41,7 @@
 ## Workshops
 **table name: workshops**
 
-| id | title | photo | start_date | end_date | program | content | dance_id | techer_id | level | facebook_event | application_form |
+| id | title | photo | start_date | end_date | program | content | dance_id | teacher_id | level | facebook_event | application_form |
 | -------- | -------- | -------- | -------- | -------- | -------- | -------- | -------- | -------- | -------- | -------- | -------- |
 | int     | text     | text |  datetime |  datetime | text | text | int | int | text | text | text |
 
@@ -49,9 +49,9 @@
 ## Parties
 **table name: parties**
 
-| id | title | photo | start_date | end_date | program | content | dance_id | level | facebook_event | application_form | spot | bss |
-| -------- | -------- | -------- | -------- | -------- | -------- | -------- | -------- | -------- | -------- | -------- | -------- | -------- |
-| int     | text     | text |  datetime |  datetime | text | text | int | text | text | text | text | text |
+| id | title | photo | start_date | end_date | program | content | dance_id | facebook_event | application_form | spot | bss |
+| -------- | -------- | -------- | -------- | -------- | -------- | --------| -------- | -------- | -------- | -------- | -------- |
+| int     | text     | text |  datetime |  datetime | text | text | int | text | text | text | text |
 
 
 ## Party teacher
