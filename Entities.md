@@ -31,9 +31,9 @@
 ## Articles
 **table name: articles**
 
-| id | title | photo | content |
-| -------- | -------- | -------- | -------- |
-| int     | text     |  text |  text nullable |
+| id | title | photo | content | published_at |
+| -------- | -------- | -------- | -------- | -------- |
+| int     | text     |  text |  text nullable | datetime nullable |
 
 
 
