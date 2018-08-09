@@ -49,9 +49,9 @@
 ## Parties
 **table name: parties**
 
-| id | title | photo | start_date | end_date | program | content | dance_id | facebook_event | application_form | spot | bss |
-| -------- | -------- | -------- | -------- | -------- | -------- | --------| -------- | -------- | -------- | -------- | -------- |
-| int     | text     | text |  datetime |  datetime | text | text | int | text | text | text | text |
+| id | title | photo | start_date | end_date | program | content | dance_id | facebook_event | application_form | spot | bss | dj_id | band_id |
+| -------- | -------- | -------- | -------- | -------- | -------- | --------| -------- | -------- | -------- | -------- | -------- | -------- | -------- |
+| int     | text     | text |  datetime |  datetime | text | text | int | text | text | text | text | int | int |
 
 
 ## Party teacher
