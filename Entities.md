@@ -66,12 +66,12 @@
 
 | id | name | email | role | authsch_id | member_id |
 | -------- | -------- | -------- | -------- | -------- | -------- | 
-| int     | text     | text |  text | int | int |
+| int     | text     | text |  text | text | int |
 
 ## Members
 **table name: members**
 
 | id | name | email | position | description |
 | --- | --- | --- | --- | --- | 
-| int | text | text | text | int |
+| int | text | text | text | text |
 
