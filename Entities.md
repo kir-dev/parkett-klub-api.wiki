@@ -49,17 +49,30 @@
 ## Parties
 **table name: parties**
 
-| id | title | photo | start_date | end_date | program | content | dance_id | facebook_event | application_form | spot | bss | dj_id | band_id |
-| -------- | -------- | -------- | -------- | -------- | -------- | --------| -------- | -------- | -------- | -------- | -------- | -------- | -------- |
-| int     | text     | text |  datetime |  datetime | text | text | int | text | text | text | text | int | int nullable |
+| id | title | photo | start_date | end_date | program | content | dance_id | facebook_event | application_form | spot | bss | party_teacher_id |
+| -------- | -------- | -------- | -------- | -------- | -------- | --------| -------- | -------- | -------- | -------- | -------- | -------- |
+| int     | text     | text |  datetime |  datetime | text | text | int | text | text | text | text | party_teacher_id |
+
+
+## DJ party
+**table name: dj_party**
+| dj_id | party_id |
+| -------- | -------- |
+| int     | int     |
+
+## Band party
+**table name: band_party**
+| band_id | party_id |
+| -------- | -------- |
+| int     | int   |
 
 
 ## Party teacher
 **table name: party_teacher**
 
-| id | party_id | teacher_id | dance_id | level | length |
-| -------- | -------- | -------- | -------- | -------- | -------- | 
-| int     | int     | int |  int | text | text |
+| id | teacher_id | dance_id | level | length |
+| -------- | -------- | -------- | -------- | -------- | 
+| int     | int |  int | text | text |
 
 ## Users
 **table name: users**
