@@ -84,7 +84,7 @@
 ## Members
 **table name: members**
 
-| id | name | email | position | description |
-| --- | --- | --- | --- | --- | 
-| int | text | text | text | text |
+| id | name | email | position | description | image |
+| --- | --- | --- | --- | --- | --- |
+| int | text | text | text | text | --- |
 
