@@ -56,12 +56,14 @@
 
 ## DJ party
 **table name: dj_party**
+
 | dj_id | party_id |
 | -------- | -------- |
 | int     | int     |
 
 ## Band party
 **table name: band_party**
+
 | band_id | party_id |
 | -------- | -------- |
 | int     | int   |
@@ -86,5 +88,5 @@
 
 | id | name | email | position | description | image |
 | --- | --- | --- | --- | --- | --- |
-| int | text | text | text | text | --- |
+| int | text | text | text | text | text |
 
