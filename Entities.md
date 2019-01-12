@@ -19,12 +19,20 @@
 | -------- | -------- | -------- |
 | int     | text     | text nullable |
 
+
+## Dance types
+**table name: dance_types**
+
+| id | name | color | image |
+| -------- | -------- | -------- | -------- |
+| int     | text     | text | text |
+
 ## Dances
 **table name: dances**
 
-| id | name | content |
-| -------- | -------- | -------- |
-| int     | text     | text nullable |
+| id | name | content | dance_type_id |
+| -------- | -------- | -------- | -------- |
+| int     | text     | text nullable | integer |
 
 
 
