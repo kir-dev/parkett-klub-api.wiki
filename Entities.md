@@ -57,9 +57,9 @@
 ## Parties
 **table name: parties**
 
-| id | title | photo | start_date | end_date | program | content | dance_id | facebook_event | application_form | spot | bss | party_teacher_id |
+| id | title | photo | start_date | end_date | program | content | dance_id | facebook_event | application_form | spot | bss | party_dance_teacher_id |
 | -------- | -------- | -------- | -------- | -------- | -------- | --------| -------- | -------- | -------- | -------- | -------- | -------- |
-| int     | text     | text |  datetime |  datetime | text | text | int | text | text | text | text | party_teacher_id |
+| int     | text     | text |  datetime |  datetime | text | text | int | text | text | text | text | party_dance_teacher_id |
 
 
 ## DJ party
