@@ -77,10 +77,10 @@
 | int     | int   |
 
 
-## Party teacher
-**table name: party_teacher**
+## Dance-Party teacher
+**table name: dance_party_teacher**
 
-| id | teacher_id | dance_id | level | length |
+| id | dance_teacher_id | dance_id | level | length |
 | -------- | -------- | -------- | -------- | -------- | 
 | int     | int |  int | text | text |
 
