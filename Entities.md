@@ -58,7 +58,7 @@
 **table name: parties**
 
 | id | title | photo | start_date | end_date | program | content | facebook_event | application_form | spot | bss | dance_course_id |
-| -------- | -------- | -------- | -------- | -------- | -------- | --------| -------- | -------- | -------- | -------- | -------- | -------- |
+| -------- | -------- | -------- | -------- | -------- | -------- | --------| -------- | -------- | -------- | -------- | -------- |
 | int     | text     | text |  datetime |  datetime | text | text | string | string | string | string | dance_course_id |
 
 
