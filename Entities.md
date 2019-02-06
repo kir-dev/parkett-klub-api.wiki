@@ -49,7 +49,7 @@
 ## Workshops
 **table name: workshops**
 
-| id | title | photo | start_date | end_date | program | content | dance_id | teacher_id | theme | facebook_event | application_form | party_id |
+| id | title | photo | start_date | end_date | program | content | dance_id | dance_teacher_id | theme | facebook_event | application_form | party_id |
 | -------- | -------- | -------- | -------- | -------- | -------- | -------- | -------- | -------- | -------- | -------- | -------- | -------- |
 | int     | text     | text |  datetime |  datetime | text | text | int | int | text | text | text | int |
 
